@@ -2,6 +2,10 @@
 
 A compact, stacked CPU, CPU temperature, RAM, and optional NVIDIA GPU utilization and temperature monitor for the GNOME Shell top bar.
 
+## Screenshot
+
+![TopBar Stats in the GNOME top bar](assets/preview.png)
+
 ## Features
 
 - **Low-overhead system metrics**: Reads `/proc/stat`, `/proc/meminfo`, and `/sys/class/hwmon` (with thermal zone fallback) asynchronously every 2 seconds without spawning external commands.
