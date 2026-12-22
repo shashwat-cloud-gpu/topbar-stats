@@ -1,0 +1,9 @@
+# Build artifacts
+*.zip
+schemas/gschemas.compiled
+dist/
+
+# Editor / OS files
+.DS_Store
+*.swp
+*~

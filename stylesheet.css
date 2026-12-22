@@ -1,0 +1,40 @@
+#panel .panel-button.topbar-stats-button {
+    -natural-hpadding: 8px;
+    -minimum-hpadding: 4px;
+}
+
+.topbar-stats-box {
+    spacing: 8px;
+    padding: 0 2px;
+}
+
+.topbar-stats-metric {
+    spacing: 0px;
+    min-width: 36px;
+    padding: 0;
+    margin: 0;
+}
+
+.topbar-stats-label {
+    font-size: 8px;
+    font-weight: 600;
+    min-width: 36px;
+    text-align: center;
+    padding: 0;
+    margin: 0;
+}
+
+.topbar-stats-value {
+    font-size: 11px;
+    font-weight: 700;
+    font-feature-settings: "tnum";
+    min-width: 36px;
+    text-align: center;
+    padding: 0;
+    margin: 0;
+}
+
+.topbar-stats-menu-status {
+    font-size: 0.85em;
+    opacity: 0.7;
+}

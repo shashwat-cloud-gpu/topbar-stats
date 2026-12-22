@@ -1,0 +1,12 @@
+{
+  "name": "TopBar Stats",
+  "description": "Compact stacked CPU, RAM, temperature, and toggleable NVIDIA GPU utilization and temperature monitor in the GNOME top bar.",
+  "uuid": "topbar-stats@shashwat-cloud-gpu.github.io",
+  "url": "https://github.com/shashwat-cloud-gpu/topbar-stats",
+  "shell-version": [
+    "51"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.topbar-stats",
+  "version": 1,
+  "version-name": "1.0.0"
+}

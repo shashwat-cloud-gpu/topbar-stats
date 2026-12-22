@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.topbar-stats" path="/org/gnome/shell/extensions/topbar-stats/">
+    <key name="gpu-enabled" type="b">
+      <default>false</default>
+      <summary>Enable NVIDIA GPU monitoring</summary>
+      <description>When enabled, polls nvidia-smi every 3 seconds and displays GPU utilization in the top bar. Keep disabled to allow the dGPU to remain in D3cold.</description>
+    </key>
+    <key name="gpu-temp-enabled" type="b">
+      <default>false</default>
+      <summary>Enable NVIDIA GPU temperature monitoring</summary>
+      <description>When enabled, polls nvidia-smi every 3 seconds and displays GPU temperature in the top bar. Keep disabled to allow the dGPU to remain in D3cold.</description>
+    </key>
+  </schema>
+</schemalist>
